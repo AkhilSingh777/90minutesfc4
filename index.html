@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>90 Minutes FC | Delhi/NCR Football Academy</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;700;900&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav id="nav">
+  <a href="#hero" class="n-logo-img">
+    <img src="logo.png" alt="90 Minutes FC">
+  </a>
+  <ul class="n-links">
+    <li><a href="#hero" class="active">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#usp">Why Us</a></li>
+    <li><a href="#branches">Branches</a></li>
+    <li><a href="#staff">Staff</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <button class="n-cta" data-target="#contact">Book a trial</button>
+  <button class="hbg" id="hbg" aria-label="Menu"><span></span><span></span><span></span></button>
+</nav>
+
+<div class="mob" id="mob">
+  <a href="#hero" onclick="closeMob()">Home</a>
+  <a href="#about" onclick="closeMob()">About</a>
+  <a href="#usp" onclick="closeMob()">Why Us</a>
+  <a href="#branches" onclick="closeMob()">Branches</a>
+  <a href="#staff" onclick="closeMob()">Staff</a>
+  <a href="#contact" onclick="closeMob()">Contact</a>
+  <button class="mc" onclick="closeMob()" data-target="#contact">Book a trial</button>
+</div>
+
+<section class="hero" id="hero">
+  <canvas id="hc"></canvas>
+  <div class="hero-body">
+    <div class="h-eye">Delhi / NCR &nbsp;·&nbsp; Est. 2010</div>
+    <h1 class="h-title">Train.<br><span class="y">Fight.</span><br>Win.</h1>
+    <p class="h-sub">AIFF licensed coaching across 10+ branches. 3,500+ athletes trained since 2010. Current C Division Champions.</p>
+    <div class="h-btns">
+      <a href="#contact" class="btn-y">Book a free trial</a>
+      <a href="#about" class="btn-o">Our story</a>
+    </div>
+  </div>
+</section>
+
+<div class="stats-bar">
+  <div class="st"><span class="st-n" data-t="14">0</span><span class="st-l">Years</span></div>
+  <div class="st"><span class="st-n" data-t="3500" data-s="+">0</span><span class="st-l">Athletes trained</span></div>
+  <div class="st"><span class="st-n" data-t="30" data-s="+">0</span><span class="st-l">Trophies</span></div>
+  <div class="st"><span class="st-n" data-t="10" data-s="+">0</span><span class="st-l">Branches</span></div>
+  <div class="st"><span class="st-n" data-t="5">0</span><span class="st-l">Cities</span></div>
+</div>
+
+<section class="sec sec-dk" id="about">
+  <div class="about-grid">
+    <div class="about-body reveal-l">
+      <span class="lbl">About us</span>
+      <h2 class="sec-title">Football at the<br><span class="y">Grassroots.</span></h2>
+      <p>90 Minutes Football Club started as a community initiative to promote football in Greater Noida in 2010. Since then, we have grown to 5 cities with over 10 branches, training 3,500+ athletes across Delhi/NCR.</p>
+      <p>We are the Current Champions of C Division — and our ambitions go far beyond that.</p>
+      <div class="mission">
+        <strong>Our Mission</strong>
+        <p>To see India play the 2028 FIFA World Cup with at least one homegrown player in the squad — trained from our grassroots foundation.</p>
+      </div>
+    </div>
+    <div class="reveal-r">
+      <div class="stat-cards">
+        <div class="sc-card"><span class="n">14</span><span class="l">Years active</span></div>
+        <div class="sc-card"><span class="n">3500+</span><span class="l">Athletes trained</span></div>
+        <div class="sc-card"><span class="n">30+</span><span class="l">Trophies won</span></div>
+        <div class="sc-card"><span class="n">10+</span><span class="l">Branches</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec-dkr" id="usp">
+  <div style="max-width:1200px;margin:0 auto 48px" class="reveal">
+    <span class="lbl">Why choose us</span>
+    <h2 class="sec-title">Built for players who<br><span class="y">want more.</span></h2>
+  </div>
+  <div class="usp-grid">
+    <div class="usp-card reveal"><span class="usp-n">01</span><div class="usp-icon"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div><h3>Experienced Staff</h3><p>Over 13 years of coaching excellence, 3,000+ athletes trained across Delhi/NCR.</p></div>
+    <div class="usp-card reveal"><span class="usp-n">02</span><div class="usp-icon"><svg viewBox="0 0 24 24"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg></div><h3>30+ Trophies</h3><p>Championship-winning teams across competitions nationwide.</p></div>
+    <div class="usp-card reveal"><span class="usp-n">03</span><div class="usp-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg></div><h3>AIFF Licensed</h3><p>All coaches certified by the All India Football Federation.</p></div>
+    <div class="usp-card reveal"><span class="usp-n">04</span><div class="usp-icon"><svg viewBox="0 0 24 24"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg></div><h3>100% Scholarships</h3><p>Standout performers receive full scholarships — talent over finances, always.</p></div>
+    <div class="usp-card reveal"><span class="usp-n">05</span><div class="usp-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></div><h3>Elite Exposure</h3><p>Regular participation in prestigious competitions at state and national level.</p></div>
+    <div class="usp-card reveal"><span class="usp-n">06</span><div class="usp-icon"><svg viewBox="0 0 24 24"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></div><h3>Quality Equipment</h3><p>Every branch equipped with the latest sports technology for performance.</p></div>
+  </div>
+</section>
+
+<section class="sec sec-dk" id="branches">
+  <div class="sec-hd reveal" style="max-width:1200px;margin:0 auto 48px">
+    <span class="lbl">Our locations</span>
+    <h2 class="sec-title">A branch<br><span class="y">near you.</span></h2>
+  </div>
+  <div class="br-grid">
+    <div class="br-card reveal"><div class="br-img-wrap"><img src="branches/greater-noida.avif" alt="Greater Noida" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="br-img-ph" style="display:none"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div></div><div class="br-info"><h3>Greater Noida</h3><span>Flagship</span></div></div>
+    <div class="br-card reveal"><div class="br-img-wrap"><img src="branches/sant-nagar.avif" alt="Burari" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="br-img-ph" style="display:none"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div></div><div class="br-info"><h3>Burari</h3><span>North Delhi</span></div></div>
+    <div class="br-card reveal"><div class="br-img-wrap"><img src="branches/chanakyapuri.jpg" alt="Chanakyapuri" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="br-img-ph" style="display:none"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div></div><div class="br-info"><h3>Chanakyapuri</h3><span>Central Delhi</span></div></div>
+    <div class="br-card reveal"><div class="br-img-wrap"><img src="branches/dilshad-garden.avif" alt="Dilshad Garden" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="br-img-ph" style="display:none"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div></div><div class="br-info"><h3>Dilshad Garden</h3><span>East Delhi</span></div></div>
+    <div class="br-card reveal"><div class="br-img-wrap"><img src="branches/gtb-enclave.jpg" alt="GTB Enclave" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="br-img-ph" style="display:none"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div></div><div class="br-info"><h3>GTB Enclave</h3><span>North East Delhi</span></div></div>
+    <div class="br-card reveal"><div class="br-img-wrap"><img src="branches/indirapuram.avif" alt="Loni" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="br-img-ph" style="display:none"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div></div><div class="br-info"><h3>Loni</h3><span>Ghaziabad</span></div></div>
+    <div class="br-card reveal"><div class="br-img-wrap"><img src="branches/brij-vihar.jpg" alt="Brij Vihar" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="br-img-ph" style="display:none"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div></div><div class="br-info"><h3>Brij Vihar</h3><span>Ghaziabad</span></div></div>
+    <div class="br-card reveal"><div class="br-img-wrap"><img src="branches/karkardooma.avif" alt="Karkardooma" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="br-img-ph" style="display:none"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div></div><div class="br-info"><h3>Karkardooma</h3><span>East Delhi</span></div></div>
+    <div class="br-card reveal"><div class="br-img-wrap"><img src="branches/wave-city.jpg" alt="Wave City" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="br-img-ph" style="display:none"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div></div><div class="br-info"><h3>Wave City</h3><span>Ghaziabad</span></div></div>
+  </div>
+</section>
+
+<section class="testi-sec" id="testimonials">
+  <div class="testi-inner reveal">
+    <span class="lbl">Inspiration</span>
+    <div class="swiper testi-swiper">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide">
+          <blockquote class="testi-q">"Happy to hear the story and glad to know that it's a club from Delhi! I will drop by when I am in Delhi next. <em>See you soon and all the best!</em>"</blockquote>
+          <div class="testi-auth">
+            <div class="testi-av"><img src="testimonials/sunil-chhetri.jpg" alt="Sunil Chhetri" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><span class="tav-init" style="display:none">SC</span></div>
+            <div class="testi-info"><strong>Sunil Chhetri</strong><span>Captain, Indian National Football Team</span></div>
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <blockquote class="testi-q">"90 Minutes FC represents everything right about grassroots football in India. <em>The passion, the commitment, the results.</em>"</blockquote>
+          <div class="testi-auth">
+            <div class="testi-av"><img src="testimonials/alumni.jpg" alt="NMFC Alumni" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><span class="tav-init" style="display:none">NA</span></div>
+            <div class="testi-info"><strong>NMFC Alumni</strong><span>National Level Player</span></div>
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <blockquote class="testi-q">"Training here gave me the foundation I needed. The coaches are world-class. <em>This club changed my life.</em>"</blockquote>
+          <div class="testi-auth">
+            <div class="testi-av"><img src="testimonials/graduate.jpg" alt="Academy Graduate" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><span class="tav-init" style="display:none">AG</span></div>
+            <div class="testi-info"><strong>Academy Graduate</strong><span>State Level Athlete</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="swiper-pagination testi-pagination"></div>
+      <div class="testi-nav">
+        <button class="testi-btn testi-prev" aria-label="Previous"><svg viewBox="0 0 24 24"><polyline points="15 18 9 12 15 6"/></svg></button>
+        <button class="testi-btn testi-next" aria-label="Next"><svg viewBox="0 0 24 24"><polyline points="9 18 15 12 9 6"/></svg></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec sec-dk" id="staff">
+  <div class="reveal" style="max-width:1200px;margin:0 auto 48px">
+    <span class="lbl">Our team</span>
+    <h2 class="sec-title">The shoulders<br><span class="y">that carry us.</span></h2>
+  </div>
+  <div class="staff-grid">
+    <div class="st-card reveal"><div class="st-img"><img src="staff/rekha-chauhan.jpg" alt="Dr. Rekha Chauhan" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="init" style="display:none">RC</div></div><div class="st-meta"><h3>Dr. Rekha Chauhan</h3><span>President</span></div><div class="st-ov"><p>Psychologist &amp; mental health educationist with 15+ years of expertise guiding athletes.</p></div></div>
+    <div class="st-card reveal"><div class="st-img"><img src="staff/pankaj-singh.png" alt="Adv. Pankaj Singh" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="init" style="display:none">PS</div></div><div class="st-meta"><h3>Adv. Pankaj Singh</h3><span>Managing Trustee</span></div><div class="st-ov"><p>Founder and driving force behind 90 Minutes FC since its inception in 2010.</p></div></div>
+    <div class="st-card reveal"><div class="st-img"><img src="staff/vishva-tarar.png" alt="Vishva Abhishek Tarar" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="init" style="display:none">VT</div></div><div class="st-meta"><h3>Vishva Abhishek Tarar</h3><span>CFO</span></div><div class="st-ov"><p>Managing the financial health and long-term growth strategy of the club.</p></div></div>
+    <div class="st-card reveal"><div class="st-img"><img src="staff/mohit-bhandari.jpg" alt="Mohit Singh Bhandari" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="init" style="display:none">MB</div></div><div class="st-meta"><h3>Mohit Singh Bhandari</h3><span>Program Director</span></div><div class="st-ov"><p>Overseeing all training programs and athlete development pathways across branches.</p></div></div>
+    <div class="st-card reveal"><div class="st-img"><img src="staff/khushwant-singh.jpg" alt="Khushwant Singh" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="init" style="display:none">KS</div></div><div class="st-meta"><h3>Khushwant Singh</h3><span>Legal Advisor</span></div><div class="st-ov"><p>Ensuring legal compliance and protecting the club's interests at every level.</p></div></div>
+    <div class="st-card reveal"><div class="st-img"><img src="staff/kartike-pandey.jpeg" alt="Kartike Pandey" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="init" style="display:none">KP</div></div><div class="st-meta"><h3>Kartike Pandey</h3><span>Marketing Head</span></div><div class="st-ov"><p>Growing the 90 Minutes brand across Delhi/NCR and building community presence.</p></div></div>
+    <div class="st-card reveal"><div class="st-img"><img src="staff/prateek-parmar.png" alt="Prateek Parmar" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="init" style="display:none">PP</div></div><div class="st-meta"><h3>Prateek Parmar</h3><span>Public Relations Officer</span></div><div class="st-ov"><p>Managing public relations and building strategic partnerships for 90 Minutes FC across Delhi/NCR.</p></div></div>
+  </div>
+</section>
+
+<section class="sec sec-dkr" id="hof">
+  <div class="reveal" style="max-width:1200px;margin:0 auto 48px">
+    <span class="lbl">Hall of fame</span>
+    <h2 class="sec-title">Players who<br><span class="y">made us proud.</span></h2>
+  </div>
+  <div class="hof-grid">
+    <div class="hof-card reveal"><div class="hof-wrap"><img src="hof/player1.gif" alt="Player 1" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="hof-ph" style="display:none">01</div></div><div class="hof-ov"><div><h3>Player Name</h3><span>Hall of Fame</span></div></div></div>
+    <div class="hof-card reveal"><div class="hof-wrap"><img src="hof/player2.gif" alt="Player 2" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="hof-ph" style="display:none">02</div></div><div class="hof-ov"><div><h3>Player Name</h3><span>Hall of Fame</span></div></div></div>
+    <div class="hof-card reveal"><div class="hof-wrap"><img src="hof/player3.gif" alt="Player 3" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="hof-ph" style="display:none">03</div></div><div class="hof-ov"><div><h3>Player Name</h3><span>Hall of Fame</span></div></div></div>
+    <div class="hof-card reveal"><div class="hof-wrap"><img src="hof/player4.gif" alt="Player 4" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="hof-ph" style="display:none">04</div></div><div class="hof-ov"><div><h3>Player Name</h3><span>Hall of Fame</span></div></div></div>
+    <div class="hof-card reveal"><div class="hof-wrap"><img src="hof/player5.gif" alt="Player 5" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="hof-ph" style="display:none">05</div></div><div class="hof-ov"><div><h3>Player Name</h3><span>Hall of Fame</span></div></div></div>
+    <div class="hof-card reveal"><div class="hof-wrap"><img src="hof/player6.gif" alt="Player 6" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><div class="hof-ph" style="display:none">06</div></div><div class="hof-ov"><div><h3>Player Name</h3><span>Hall of Fame</span></div></div></div>
+  </div>
+</section>
+
+<section class="sec sec-dk" id="contact">
+  <div class="reveal" style="max-width:1200px;margin:0 auto 48px">
+    <span class="lbl">Get in touch</span>
+    <h2 class="sec-title">Ready to start<br><span class="y">training?</span></h2>
+  </div>
+  <div class="ct-grid">
+    <div class="reveal-l">
+      <div class="ct-det"><div class="ct-ico"><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.99 13a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.9 2.18h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div><div class="ct-txt"><strong>Call us</strong><p>+91-851-000-4555<br>+91-9910-533-099</p></div></div>
+      <div class="ct-det"><div class="ct-ico"><svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div><div class="ct-txt"><strong>Email</strong><p><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="a5cccbc3cae59c95c8cccbd0d1c0d6c3c68bcccb">[email&#160;protected]</a><br><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="c9a8aaa8adaca4b089f0f9a4a0a7bcbdacbaafaae7a0a7">[email&#160;protected]</a></p></div></div>
+      <div class="ct-det"><div class="ct-ico"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div><div class="ct-txt"><strong>Head office</strong><p>GC-42, 4th Floor, Aditya Gold Crest,<br>Vaibhav Khand, Indirapuram,<br>Ghaziabad – 201014</p></div></div>
+      <div class="ct-det"><div class="ct-ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div><div class="ct-txt"><strong>Office hours</strong><p>Mon–Fri: 12:00 PM – 2:00 PM<br>Sat–Sun: Closed</p></div></div>
+    </div>
+    <div class="ct-form reveal-r">
+      <form id="ct-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+        <div class="fg"><label>Full name</label><input type="text" name="name" placeholder="Your name" required></div>
+        <div class="fg"><label>Mobile number</label><input type="tel" name="phone" placeholder="+91 XXXXX XXXXX" required></div>
+        <div class="fg"><label>Preferred position</label><input type="text" name="position" placeholder="e.g. Striker, Goalkeeper"></div>
+        <div class="fg"><label>Academy location</label>
+          <select name="branch" required>
+            <option value="">Select a branch</option>
+            <option>Greater Noida</option><option>Burari</option><option>Chanakyapuri</option>
+            <option>Dilshad Garden</option><option>GTB Enclave</option><option>Loni</option>
+            <option>Brij Vihar</option><option>Karkardooma</option><option>Wave City</option>
+          </select>
+        </div>
+        <button type="submit" class="f-sub" id="cf-btn">Submit enquiry</button>
+        <div id="cf-msg" class="cf-msg" style="display:none"></div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="ft-grid">
+    <div class="ft-brand">
+      <a href="#hero"><img src="logo.png" alt="90 Minutes FC" class="ft-logo"></a>
+      <p>Grassroots football across Delhi/NCR since 2010. Training champions, building futures.</p>
+      <div class="ft-soc">
+        <a class="ft-s" href="https://facebook.com/nmfc2010" target="_blank"><svg viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+        <a class="ft-s" href="https://instagram.com/90minutesfc" target="_blank"><svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+        <a class="ft-s" href="https://youtube.com/channel/UCQY4G2_gTDoK_4Kt75Ugp9g" target="_blank"><svg viewBox="0 0 24 24"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 0 0-1.95 1.96A29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58A2.78 2.78 0 0 0 3.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.95A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02"/></svg></a>
+        <a class="ft-s" href="https://twitter.com/90minutesfc" target="_blank"><svg viewBox="0 0 24 24"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg></a>
+      </div>
+    </div>
+    <div class="ft-col"><h4>Navigate</h4><ul><li><a href="#hero">Home</a></li><li><a href="#about">About</a></li><li><a href="#usp">Why Us</a></li><li><a href="#branches">Branches</a></li><li><a href="#staff">Staff</a></li><li><a href="#contact">Contact</a></li></ul></div>
+    <div class="ft-col"><h4>Legal</h4><ul><li><a href="privacy-policy.html">Privacy Policy</a></li><li><a href="terms.html">Terms &amp; Conditions</a></li><li><a href="refund-policy.html">Refund Policy</a></li></ul></div>
+    <div class="ft-col"><h4>Contact</h4><ul><li><a href="tel:+918510004555">+91-851-000-4555</a></li><li><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="335a5d555c730a035e5a5d4647564055501d5a5d">[email&#160;protected]</a></li><li><a href="#">Mon–Fri: 12PM–2PM</a></li></ul>
+      <a href="#contact" class="btn-y" style="display:inline-block;margin-top:20px;font-size:12px;padding:10px 20px">Book a trial</a>
+    </div>
+  </div>
+  <div class="ft-bot">
+    <p>NMFC &copy; 2025. All rights res
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
